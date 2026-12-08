@@ -64,6 +64,18 @@ You need a Buffer API key to use this node. Learn more [here](https://developers
 - [Buffer](https://buffer.com)
 - [Developer Portal](https://developers.buffer.com/)
 
+## Development
+
+Install [mise](https://mise.jdx.dev/). Then run these commands:
+
+```bash
+mise install        # installs the Node and pnpm versions in mise.toml
+pnpm install
+pnpm run build
+pnpm test
+pnpm run lint
+```
+
 ## License
 
 [MIT](LICENSE.md)
