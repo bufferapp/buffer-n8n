@@ -1,0 +1,11 @@
+lockfile:
+  format: v13
+minimumReleaseAge: 2880
+saveExact: true
+allowBuilds:
+  '@parcel/watcher': false # prebuilt binary is in the lockfile
+  cpu-features: false # optional dependency of ssh2
+  eslint-plugin-n8n-nodes-base: false # preinstall is only an "only-allow pnpm" guard
+  isolated-vm: false # n8n loads it in its own process
+  ssh2: false # pulled in by n8n-workflow
+  unrs-resolver: false # lint passes without it
