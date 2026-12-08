@@ -1,5 +1,6 @@
-# Pins Node and pnpm for this repo. Keep this copy in step:
+# Pins Node and pnpm for this repo. When you change a version, keep these copies in step:
 # - package.json "packageManager"
+# - pnpm-lock.yaml "packageManagerDependencies" (run pnpm install to rewrite it)
 [tools]
 node = "26.14.0"
 pnpm = "12.26.0"
