@@ -2,5 +2,5 @@
 # - package.json "packageManager"
 # - pnpm-lock.yaml "packageManagerDependencies" (run pnpm install to rewrite it)
 [tools]
-node = "26.14.0"
+node = "26.15.0"
 pnpm = "12.26.0"
